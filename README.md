@@ -1,5 +1,7 @@
 React Front end for DocAskAPI which is a ASP.NET Core Web API for AI-powered chat, document question answering, and agent workflows.
 
+React Frontend Url in Azure: https://purple-field-0c6c4880f.4.azurestaticapps.net
+
 It integrates Azure OpenAI for chat completions and embeddings, Azure AI Search for vector
 retrieval, and Semantic
 Kernel for agent orchestration and function calling. It also supports conversation memory,
